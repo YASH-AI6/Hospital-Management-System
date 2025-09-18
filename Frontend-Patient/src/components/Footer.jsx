@@ -25,31 +25,31 @@ const Footer = () => {
           </div>
           <div>
             <h4>Developed by</h4>
-            <p>Muhammad Fairooz</p>
+            <p>Yash Saini</p>
             <div className="social-icons">
               <a
-                href="https://fairooz2150.github.io/Fairooz/"
+                href="https://github.com/YASH-AI6"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 <IoGlobeOutline />
               </a>
               <a
-                href="https://www.linkedin.com/in/muhammad-fairooz-0b1136268/?trk=public-profile-join-page"
+                href="https://www.linkedin.com/in/sainiyash11"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 <RxLinkedinLogo />
               </a>
               <a
-                href="https://github.com/Fairooz2150"
+                href="https://github.com/YASH-AI6"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 <FaGithub />
               </a>
               <a
-                href="https://www.instagram.com/marsh__mell_o/?igsh=MWhwZmI5NDRsMWoxMQ%3D%3D"
+                href="https://www.instagram.com/_yashsaini11?igsh=aGluZW9rODU0eDFz"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -65,11 +65,11 @@ const Footer = () => {
             </div>
             <div>
               <MdEmail />
-              <span>lifecare@gmail.com</span>
+              <span>yash.saini212005@gmail.com</span>
             </div>
             <div>
             <FaLocationDot/>
-            <span>Kerala, India</span>
+            <span>Haryana, India</span>
             </div>
           </div>
         </div>
